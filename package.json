@@ -1,0 +1,8 @@
+{
+  "name": "fshud-plugin-ttt-tactical-assistant",
+  "version": "1.4.0",
+  "private": true,
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  }
+}
